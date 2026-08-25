@@ -1,0 +1,22 @@
+NIMBUSCLOUD — PRICING AND SLA (SAMPLE DOCUMENT)
+
+PRICING TIERS
+Free tier: up to 10,000 API calls per month, community support only, no SLA.
+Pro tier: $49/month, up to 500,000 API calls per month, email support with
+  24-hour response time, 99.9% uptime SLA.
+Enterprise tier: custom pricing, unlimited API calls, dedicated support with
+  1-hour response time, 99.99% uptime SLA, custom data residency options.
+
+UPTIME SLA CREDITS
+If monthly uptime falls below the guaranteed SLA, customers receive service
+credits: 10% credit for uptime between 99.0% and the SLA threshold, 25%
+credit for uptime between 95.0% and 99.0%, and 50% credit below 95.0%.
+
+BILLING
+Usage is billed monthly in arrears based on actual API calls made. Overage
+beyond a plan's included calls is billed at $0.001 per additional call on
+the Pro tier. Enterprise overage rates are set in the custom contract.
+
+CANCELLATION
+Subscriptions can be cancelled at any time and remain active until the end
+of the current billing cycle. There are no cancellation fees or penalties.

@@ -1,0 +1,26 @@
+NIMBUSCLOUD — API REFERENCE (SAMPLE DOCUMENT)
+
+AUTHENTICATION
+All API requests require a Bearer token in the Authorization header. Tokens
+expire after 24 hours and can be refreshed via POST /v1/auth/refresh using
+your refresh token. Rate limits apply per token, not per IP address.
+
+RATE LIMITS
+The default tier allows 100 requests per minute per token. The Pro tier
+allows 1,000 requests per minute. Exceeding the limit returns a 429 status
+code with a Retry-After header indicating how many seconds to wait.
+
+ENDPOINTS
+GET /v1/resources - lists all resources, paginated at 50 per page by default
+POST /v1/resources - creates a new resource, requires a JSON body with
+  "name" and "type" fields
+DELETE /v1/resources/{id} - deletes a resource; this action is irreversible
+  and does not support soft-delete or recovery
+
+ERROR CODES
+400 - malformed request body
+401 - missing or expired authentication token
+403 - valid token but insufficient permissions for this resource
+404 - resource not found
+429 - rate limit exceeded
+500 - internal server error, safe to retry with exponential backoff

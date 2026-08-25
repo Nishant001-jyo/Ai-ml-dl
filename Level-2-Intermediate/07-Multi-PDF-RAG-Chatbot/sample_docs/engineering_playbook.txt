@@ -1,0 +1,28 @@
+NIMBUSCART — ENGINEERING PLAYBOOK (SAMPLE DOCUMENT)
+
+1. CODE REVIEW STANDARDS
+Every pull request requires at least one approval before merging to main.
+PRs touching payment or authentication code require two approvals, one of
+which must be from the security team. Reviews should focus on correctness,
+readability, and test coverage rather than personal style preferences.
+
+2. DEPLOYMENT PROCESS
+Deployments to production happen through the CI/CD pipeline only; manual
+deployments are disabled. Every deploy runs the full test suite, a security
+scan, and a canary release to 5% of traffic for 30 minutes before full rollout.
+
+3. ON-CALL ROTATION
+Engineers rotate on-call duty weekly, Monday to Monday. The on-call engineer
+must acknowledge P1 incidents within 15 minutes. Post-incident reviews are
+required for any outage longer than 10 minutes and must be published within
+3 business days.
+
+4. TESTING REQUIREMENTS
+New features require unit test coverage of at least 80% for touched files.
+Critical payment paths require integration tests in addition to unit tests.
+Flaky tests must be fixed or quarantined within one sprint of being flagged.
+
+5. API VERSIONING
+Public APIs are versioned in the URL path (e.g. /v2/orders). Breaking changes
+require a new major version and a minimum 6-month deprecation notice for the
+previous version before it is shut down.

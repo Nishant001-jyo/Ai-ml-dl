@@ -1,0 +1,27 @@
+NIMBUSCLOUD — SECURITY AND COMPLIANCE (SAMPLE DOCUMENT)
+
+DATA ENCRYPTION
+All data is encrypted at rest using AES-256 and in transit using TLS 1.3.
+Encryption keys are rotated automatically every 90 days and are never
+stored alongside the encrypted data itself.
+
+COMPLIANCE CERTIFICATIONS
+NimbusCloud maintains SOC 2 Type II certification, renewed annually through
+an independent third-party audit. Enterprise customers can request a copy
+of the latest audit report under NDA.
+
+DATA RESIDENCY
+By default, customer data is stored in the US-East region. Enterprise
+customers can request data residency in the EU or APAC regions at
+onboarding; residency cannot be changed retroactively without a full
+data migration process.
+
+INCIDENT DISCLOSURE
+In the event of a confirmed security incident affecting customer data,
+affected customers are notified within 72 hours of confirmation, in line
+with common regulatory requirements such as GDPR.
+
+ACCESS CONTROL
+NimbusCloud supports role-based access control (RBAC) with four built-in
+roles: Viewer, Editor, Admin, and Owner. Custom roles are available on the
+Enterprise tier only.

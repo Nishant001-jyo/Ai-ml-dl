@@ -1,0 +1,25 @@
+ACME ROBOTICS — PRODUCT FAQ (SAMPLE DOCUMENT)
+
+Q: What is the battery life of the Acme Delivery Bot v3?
+A: The Delivery Bot v3 has a battery life of approximately 9 hours of
+continuous operation, or roughly 40km of delivery range on a single charge.
+
+Q: How long does a full charge take?
+A: A full charge from empty takes about 2.5 hours using the fast-charge dock,
+or 6 hours using a standard outlet.
+
+Q: What is the maximum payload?
+A: The Delivery Bot v3 can carry up to 15kg across two insulated compartments,
+one for hot items and one for cold items.
+
+Q: Is the robot waterproof?
+A: The robot is rated IP54, meaning it can operate safely in light rain, but
+should not be submerged or used in heavy storms.
+
+Q: What is the warranty period?
+A: All Acme Delivery Bots come with a 2-year manufacturer warranty covering
+parts and labor, extendable to 4 years with the Acme Care+ plan.
+
+Q: How do I reset the robot to factory settings?
+A: Hold the power button and the pause button together for 10 seconds until
+the status light flashes blue three times, then follow the voice prompts.

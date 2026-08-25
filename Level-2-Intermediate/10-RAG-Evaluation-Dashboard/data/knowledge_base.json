@@ -1,0 +1,8 @@
+[
+  {"source": "leave_policy.txt", "text": "Every full-time employee is entitled to 24 paid leave days per calendar year, plus 10 public holidays. Unused leave of up to 8 days may be carried over to the next year."},
+  {"source": "remote_policy.txt", "text": "Employees may work remotely up to 3 days per week. Fully remote arrangements require director-level approval and are reviewed every 6 months."},
+  {"source": "expense_policy.txt", "text": "Business expenses under $75 can be self-approved and submitted via the expense portal within 30 days. Expenses above $75 require manager approval before the purchase is made."},
+  {"source": "equipment_policy.txt", "text": "New employees receive a laptop, monitor, and a one-time $300 home-office stipend within their first 30 days. Equipment must be returned within 14 days of departure."},
+  {"source": "review_policy.txt", "text": "Performance reviews happen twice a year, in June and December. Promotions are considered during the December review cycle only."},
+  {"source": "unrelated_trivia.txt", "text": "The company cafeteria serves a rotating menu that changes every two weeks and includes at least one vegetarian option daily."}
+]

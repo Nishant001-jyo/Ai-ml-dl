@@ -1,0 +1,29 @@
+ARJUN MEHTA
+Email: arjun.mehta.sample@example.com | Phone: +91-91234-56789 | Pune, India
+
+SUMMARY
+Recent Computer Science graduate with internship experience in machine
+learning and a strong academic foundation in data structures and algorithms.
+Passionate about applied ML and eager to grow into a full ML engineering role.
+
+EXPERIENCE
+Machine Learning Intern, GreenLeaf AgriTech (Jun 2024 - Dec 2024)
+- Built a crop-disease image classifier (CNN, PyTorch) reaching 89% validation
+  accuracy on a 5-class dataset of 12,000 labeled leaf images.
+- Wrote data-cleaning scripts in Pandas that removed ~15% duplicate/corrupted
+  entries from the training dataset, improving downstream model accuracy.
+
+Teaching Assistant, Data Structures & Algorithms, MIT-WPU (Jan 2024 - May 2024)
+- Ran weekly lab sessions for 40 students and graded assignments on graph
+  algorithms and dynamic programming.
+
+EDUCATION
+B.Tech in Computer Science, MIT World Peace University, Pune (2021 - 2025)
+
+PROJECTS
+- Sentiment analysis on product reviews using TF-IDF + Logistic Regression
+  (85% accuracy on a held-out test set), deployed as a small Flask demo.
+- Chess move recommender using a simple minimax search with alpha-beta pruning.
+
+SKILLS
+Python, PyTorch, scikit-learn, Pandas, NumPy, SQL, Flask, Git, basic AWS

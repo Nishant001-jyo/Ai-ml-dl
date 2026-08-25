@@ -1,0 +1,7 @@
+CATEGORY: engineering
+TITLE: Code Review Standards
+
+Every pull request requires at least one approval before merging to main.
+PRs touching payment or authentication code require two approvals, one of
+which must be from the security team. New features require unit test
+coverage of at least 80% for touched files.

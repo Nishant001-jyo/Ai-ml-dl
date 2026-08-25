@@ -1,0 +1,28 @@
+NIMBUSCART — SECURITY POLICY (SAMPLE DOCUMENT)
+
+1. PASSWORD REQUIREMENTS
+All employee accounts require passwords of at least 14 characters with
+multi-factor authentication enabled. Passwords must be rotated every 180
+days for accounts with access to production systems.
+
+2. DATA CLASSIFICATION
+Customer payment data is classified as "Restricted" and may only be accessed
+by engineers with explicit PCI-scope approval, logged and reviewed monthly.
+Internal analytics data is classified as "Internal" and accessible to all
+employees by default.
+
+3. INCIDENT RESPONSE
+Any suspected data breach must be reported to the security team within 1
+hour of discovery. The security team has 24 hours to assess severity and,
+if customer data is confirmed affected, must notify affected users within
+72 hours in accordance with regulatory requirements.
+
+4. VENDOR ACCESS
+Third-party vendors requesting system access must complete a security review
+and sign a data processing agreement before any credentials are issued.
+Vendor access is automatically revoked after 90 days unless explicitly renewed.
+
+5. DEVICE SECURITY
+All company laptops must have full-disk encryption and endpoint detection
+software installed before being issued. Lost or stolen devices must be
+reported within 2 hours so they can be remotely wiped.

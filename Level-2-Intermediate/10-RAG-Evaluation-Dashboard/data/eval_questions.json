@@ -1,0 +1,7 @@
+[
+  {"question": "How many paid leave days do employees get per year?", "ground_truth": "24 paid leave days per calendar year, plus 10 public holidays.", "relevant_sources": ["leave_policy.txt"]},
+  {"question": "How many days per week can employees work remotely?", "ground_truth": "Up to 3 days per week without special approval.", "relevant_sources": ["remote_policy.txt"]},
+  {"question": "What is the approval threshold for business expenses?", "ground_truth": "Expenses under $75 can be self-approved; above $75 needs manager approval.", "relevant_sources": ["expense_policy.txt"]},
+  {"question": "When do performance reviews happen?", "ground_truth": "Twice a year, in June and December.", "relevant_sources": ["review_policy.txt"]},
+  {"question": "What home-office stipend do new employees get?", "ground_truth": "A one-time $300 home-office stipend within their first 30 days.", "relevant_sources": ["equipment_policy.txt"]}
+]

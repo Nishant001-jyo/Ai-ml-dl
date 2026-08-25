@@ -1,0 +1,7 @@
+CATEGORY: finance
+TITLE: Expense Reimbursement
+
+Business expenses under $75 can be self-approved and submitted via the
+expense portal within 30 days. Expenses above $75 require manager approval
+before the purchase is made. Travel expenses are reimbursed at actual cost
+with receipts, and must be submitted within 60 days of the trip.

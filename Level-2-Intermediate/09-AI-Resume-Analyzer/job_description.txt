@@ -1,0 +1,18 @@
+JOB POSTING: Machine Learning Engineer (Mid-Level)
+Company: Orbital Systems (sample posting)
+
+We're looking for a Machine Learning Engineer to join our applied AI team.
+
+Responsibilities:
+- Design, train, and deploy ML models for production use cases (classification,
+  forecasting, and NLP tasks).
+- Build and maintain data pipelines for model training and evaluation.
+- Collaborate with backend engineers to serve models via REST APIs.
+- Monitor deployed models for performance drift and retrain as needed.
+
+Requirements:
+- 2+ years of experience building and deploying ML models in production.
+- Strong Python skills; experience with PyTorch or TensorFlow.
+- Experience with cloud platforms (AWS preferred) and containerization (Docker).
+- Familiarity with REST API design and basic backend development.
+- Bonus: experience with MLOps tooling, Airflow, or Kubernetes.

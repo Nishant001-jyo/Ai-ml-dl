@@ -1,0 +1,7 @@
+CATEGORY: engineering
+TITLE: Deployment Process
+
+Deployments to production happen through the CI/CD pipeline only; manual
+deployments are disabled. Every deploy runs the full test suite, a security
+scan, and a canary release to 5% of traffic for 30 minutes before full
+rollout. Rollback is automatic if error rates exceed 2% during canary.

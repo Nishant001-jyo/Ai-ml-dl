@@ -1,0 +1,31 @@
+PRIYA NAIR
+Email: priya.nair.sample@example.com | Phone: +91-98765-43210 | Bengaluru, India
+
+SUMMARY
+Backend-focused software engineer with 4 years of experience building
+scalable REST APIs and data pipelines. Comfortable across the stack but
+strongest in Python, distributed systems, and cloud infrastructure.
+
+EXPERIENCE
+Software Engineer II, Kavach Fintech (2022 - Present)
+- Built a payment reconciliation service in Python/FastAPI processing
+  2M+ transactions/day, cutting reconciliation time from 6 hours to 40 minutes.
+- Migrated a monolithic Django app to a microservices architecture on AWS
+  (ECS, SQS, RDS), reducing deployment time by 70%.
+- Mentored 2 junior engineers and led weekly architecture review sessions.
+
+Software Engineer, Vistara Analytics (2020 - 2022)
+- Developed ETL pipelines using Apache Airflow and PostgreSQL for a
+  marketing analytics dashboard used by 50+ internal stakeholders.
+- Implemented a caching layer with Redis that reduced average API latency
+  from 800ms to 120ms.
+
+EDUCATION
+B.Tech in Computer Science, VIT Vellore (2016 - 2020), CGPA 8.7/10
+
+SKILLS
+Python, FastAPI, Django, PostgreSQL, Redis, AWS (ECS, SQS, RDS, S3),
+Docker, Kubernetes (basic), Apache Airflow, Git, REST API design
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Associate (2023)

@@ -1,0 +1,20 @@
+[
+  {"id": "kb1", "source": "decision_frameworks.md", "text": "The OODA loop (Observe, Orient, Decide, Act) is a decision-making framework originally developed for military strategy, now widely used in fast-moving business environments to structure rapid iterative decisions."},
+  {"id": "kb2", "source": "decision_frameworks.md", "text": "A pre-mortem is a technique where a team imagines a project has already failed and works backward to identify what could have caused that failure, surfacing risks before they happen."},
+  {"id": "kb3", "source": "decision_frameworks.md", "text": "The RAPID framework assigns clear decision roles: Recommend, Agree, Perform, Input, and Decide, to reduce ambiguity about who actually makes the final call."},
+  {"id": "kb4", "source": "data_driven_decisions.md", "text": "A/B testing allows teams to compare two versions of a product change against real user behavior, reducing reliance on opinion-driven decisions."},
+  {"id": "kb5", "source": "data_driven_decisions.md", "text": "Regression to the mean means that an unusually good or bad result is often followed by a more average result, which can be mistaken for the effect of an intervention."},
+  {"id": "kb6", "source": "data_driven_decisions.md", "text": "Leading indicators predict future performance (e.g. user signups), while lagging indicators confirm past performance (e.g. quarterly revenue) after the fact."},
+  {"id": "kb7", "source": "risk_management.md", "text": "Expected value calculations multiply the probability of each outcome by its impact, helping compare decisions with different risk/reward profiles on a common scale."},
+  {"id": "kb8", "source": "risk_management.md", "text": "A risk matrix plots likelihood against impact to help prioritize which risks need active mitigation versus simple monitoring."},
+  {"id": "kb9", "source": "risk_management.md", "text": "Diversification reduces risk by spreading exposure across uncorrelated options, so that a single failure doesn't sink the whole outcome."},
+  {"id": "kb10", "source": "cognitive_biases.md", "text": "Confirmation bias leads decision-makers to favor information that confirms their existing beliefs while discounting contradictory evidence."},
+  {"id": "kb11", "source": "cognitive_biases.md", "text": "Sunk cost fallacy is the tendency to continue investing in a failing decision because of resources already spent, rather than future expected value."},
+  {"id": "kb12", "source": "cognitive_biases.md", "text": "Anchoring bias occurs when an initial piece of information (like a first price shown) disproportionately influences subsequent judgments."},
+  {"id": "kb13", "source": "forecasting.md", "text": "Ensemble forecasting combines predictions from multiple independent models, which often outperforms any single model because errors partially cancel out."},
+  {"id": "kb14", "source": "forecasting.md", "text": "Scenario planning develops several plausible futures (best case, base case, worst case) rather than a single point forecast, to stress-test strategy."},
+  {"id": "kb15", "source": "forecasting.md", "text": "Base rate neglect happens when people ignore general statistical information in favor of specific, vivid anecdotes when estimating probabilities."},
+  {"id": "kb16", "source": "org_decision_making.md", "text": "Two-way door decisions are easily reversible and should be made quickly and delegated; one-way door decisions are hard to reverse and warrant more deliberation."},
+  {"id": "kb17", "source": "org_decision_making.md", "text": "Groupthink occurs when a team's desire for consensus overrides realistic appraisal of alternative courses of action, often worsened by strong, early-stated leader opinions."},
+  {"id": "kb18", "source": "org_decision_making.md", "text": "A decision log recording what was decided, why, and what was expected to happen makes it possible to audit and learn from past decisions later."}
+]
